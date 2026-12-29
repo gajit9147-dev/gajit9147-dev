@@ -14,6 +14,8 @@
 
 Full-Stack & Generative AI Developer · B.Tech CSE (AI & ML), 4th semester · Vadodara, India
 
+Portfolio: [ajeetgupta.vercel.app](https://ajeetgupta.vercel.app)
+
 ## Featured builds
 | Project | What it is | Stack |
 | --- | --- | --- |
